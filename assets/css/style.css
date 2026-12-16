@@ -354,7 +354,8 @@
     transition: color var(--transition-fast);
 
     &:hover,
-    &[aria-current="true"] {
+    &[aria-current="true"],
+    &[aria-current="page"] {
       color: var(--color-amber-400);
     }
   }
@@ -760,6 +761,75 @@
     font-size: 1.15rem;
     font-weight: 800;
     color: var(--color-amber-400);
+  }
+
+  /* Institutional & Regional SEO Section (Home Antiga) */
+  .seo-intro {
+    background-color: var(--color-surface-50);
+    border-block-end: 1px solid var(--color-surface-200);
+    padding-block: clamp(2.75rem, 5vw, 4.25rem);
+  }
+
+  .seo-intro__card {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+    gap: clamp(1.5rem, 3.5vw, 3rem);
+    align-items: start;
+  }
+
+  .seo-intro__main {
+    display: grid;
+    gap: 1rem;
+    min-inline-size: 0;
+  }
+
+  .seo-intro__title {
+    font-size: clamp(1.65rem, 1.25rem + 1.5vw, 2.25rem);
+    color: var(--color-germania-700);
+  }
+
+  .seo-intro__main p {
+    color: var(--color-text-muted);
+    font-size: 0.98rem;
+  }
+
+  .seo-intro__highlights {
+    background: #fff;
+    border: 1px solid var(--color-surface-200);
+    border-block-start: 4px solid var(--color-germania-600);
+    border-radius: var(--radius-lg);
+    padding: clamp(1.35rem, 2.5vw, 2rem);
+    box-shadow: var(--shadow-sm);
+    min-inline-size: 0;
+  }
+
+  .seo-intro__aside-title {
+    font-size: 1.2rem;
+    color: var(--color-germania-700);
+    margin-block-end: 1rem;
+  }
+
+  .seo-intro__list {
+    display: grid;
+    gap: 0.85rem;
+    font-size: 0.925rem;
+    color: var(--color-text-muted);
+  }
+
+  .seo-intro__list li {
+    padding-inline-start: 1.1rem;
+    position: relative;
+  }
+
+  .seo-intro__list li::before {
+    content: "";
+    position: absolute;
+    inset-inline-start: 0;
+    inset-block-start: 0.55em;
+    inline-size: 0.45rem;
+    block-size: 0.45rem;
+    border-radius: 50%;
+    background-color: var(--color-amber-400);
   }
 
   /* Product Catalog Section (Padrão Cervejaria Germânia: Fundo claro, filtros #92000B, preços #E7272D) */
@@ -1675,6 +1745,7 @@
   /* Responsive Breakpoints */
   @media (max-width: 1024px) {
     .hero__grid,
+    .seo-intro__card,
     .calculator-grid,
     .comodato-banner,
     .contact-grid {
