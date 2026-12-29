@@ -201,32 +201,57 @@
         </div>
 
         <div class="catalog-controls" role="toolbar" aria-label="Filtrar produtos por categoria">
-          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Todos os Produtos (15)</button>
-          <button type="button" class="filter-btn" data-filter="barris" aria-pressed="false">Chopps em Barril</button>
-          <button type="button" class="filter-btn" data-filter="cervejas" aria-pressed="false">Cervejas &amp; Long Neck</button>
-          <button type="button" class="filter-btn" data-filter="especiais" aria-pressed="false">Sem Glúten &amp; Craft</button>
-          <button type="button" class="filter-btn" data-filter="growlers" aria-pressed="false">Growler PET</button>
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Todos os Produtos</button>
+          <button type="button" class="filter-btn" data-filter="barris" aria-pressed="false">Chopp Germânia (Barris)</button>
+          <button type="button" class="filter-btn" data-filter="growlers" aria-pressed="false">Growlers (1L)</button>
+          <button type="button" class="filter-btn" data-filter="cervejas" aria-pressed="false">Cervejas (Garrafa / Lata)</button>
+          <button type="button" class="filter-btn" data-filter="diversos" aria-pressed="false">Diversos &amp; Locação</button>
         </div>
 
         <div class="products-grid">
 
-          <!-- 1. Chopp Claro -->
+          <!-- 1. Chopp Germania Amber (substitui Puro Malte) -->
+          <div class="product-card-wrapper" data-category="barris">
+            <article class="product-card">
+              <div class="product-card__media">
+                <span class="product-card__badge">Substitui o Puro Malte</span>
+                <img src="../assets/images/produtos/Germania_Puro_Malte_Barril.jpg" alt="Chopp Germania Amber" class="product-card__img" width="449" height="449" loading="lazy">
+                <span class="product-card__specs-pill">Barris 10L, 15L, 20L, 30L e 50L</span>
+              </div>
+              <div class="product-card__body">
+                <span class="product-card__category">Chopp Germânia</span>
+                <h3 class="product-card__title">Chopp Germania Amber</h3>
+                <div class="product-card__price">
+                  <span class="product-card__price-label">10L a 50L</span>
+                  <span>R$ 250,00 – R$ 992,50</span>
+                </div>
+                <p class="product-card__desc">
+                  Substitui o antigo Puro Malte com coloração acobreada, colarinho cremoso e sabor equilibrado (UN: R$ 19,85/L).
+                </p>
+                <div class="product-card__actions" style="grid-template-columns: 1fr;">
+                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20cotar%20Chopp%20Germania%20Amber." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Cotar no WhatsApp</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- 2. Chopp Claro -->
           <div class="product-card-wrapper" data-category="barris">
             <article class="product-card">
               <div class="product-card__media">
                 <span class="product-card__badge">Clássico desde 1991</span>
                 <img src="../assets/images/produtos/Germania_Pilsen20Barril.jpg" alt="Chopp Claro" class="product-card__img" width="449" height="449" loading="lazy">
-                <span class="product-card__specs-pill">Barris 10L a 50L &amp; Lata 5L</span>
+                <span class="product-card__specs-pill">Barris 10L, 15L, 20L, 30L e 50L</span>
               </div>
               <div class="product-card__body">
-                <span class="product-card__category">Chopp em Barril</span>
+                <span class="product-card__category">Chopp Germânia</span>
                 <h3 class="product-card__title">Chopp Claro</h3>
                 <div class="product-card__price">
-                  <span class="product-card__price-label">A partir de</span>
+                  <span class="product-card__price-label">10L a 50L</span>
                   <span>R$ 171,30 – R$ 722,50</span>
                 </div>
                 <p class="product-card__desc">
-                  Baixa fermentação, coloração clara e cristalina. Sem conservantes e sem pasteurização, leve e refrescante. Teor alcoólico: 4,5% vol.
+                  Baixa fermentação, coloração clara e cristalina. Sem conservantes e sem pasteurização, leve e refrescante (UN: R$ 14,45/L).
                 </p>
                 <div class="product-card__actions">
                   <a href="chopp-claro/" class="btn btn--germania">Ver Detalhes</a>
@@ -236,23 +261,23 @@
             </article>
           </div>
 
-          <!-- 2. Chopp Escuro -->
+          <!-- 3. Chopp Escuro -->
           <div class="product-card-wrapper" data-category="barris">
             <article class="product-card">
               <div class="product-card__media">
                 <span class="product-card__badge">Malzbier</span>
                 <img src="../assets/images/produtos/Germania_Escuro20Barril.jpg" alt="Chopp Escuro" class="product-card__img" width="449" height="449" loading="lazy">
-                <span class="product-card__specs-pill">Barris 10L a 50L &amp; Lata 5L</span>
+                <span class="product-card__specs-pill">Barris 10L, 15L, 20L, 30L e 50L</span>
               </div>
               <div class="product-card__body">
-                <span class="product-card__category">Chopp em Barril</span>
+                <span class="product-card__category">Chopp Germânia</span>
                 <h3 class="product-card__title">Chopp Escuro</h3>
                 <div class="product-card__price">
-                  <span class="product-card__price-label">A partir de</span>
+                  <span class="product-card__price-label">10L a 50L</span>
                   <span>R$ 187,00 – R$ 787,50</span>
                 </div>
                 <p class="product-card__desc">
-                  Bebida de baixa fermentação e cor escura, com sabor equilibrado, nem tão doce nem tão amargo. Teor alcoólico: 4,5% vol.
+                  Bebida de baixa fermentação e cor escura, com sabor equilibrado, nem tão doce nem tão amargo (UN: R$ 15,75/L).
                 </p>
                 <div class="product-card__actions">
                   <a href="chopp-escuro/" class="btn btn--germania">Ver Detalhes</a>
@@ -262,49 +287,23 @@
             </article>
           </div>
 
-          <!-- 3. Chopp Slow Beer -->
-          <div class="product-card-wrapper" data-category="barris especiais">
-            <article class="product-card">
-              <div class="product-card__media">
-                <span class="product-card__badge">Artesanal Não Filtrado</span>
-                <img src="../assets/images/produtos/Germania_SlowBeer_Barril.jpg" alt="Chopp Slow Beer" class="product-card__img" width="449" height="449" loading="lazy">
-                <span class="product-card__specs-pill">Barris 10L a 50L &amp; Lata 5L</span>
-              </div>
-              <div class="product-card__body">
-                <span class="product-card__category">Chopp Especial</span>
-                <h3 class="product-card__title">Chopp Slow Beer</h3>
-                <div class="product-card__price">
-                  <span class="product-card__price-label">A partir de</span>
-                  <span>R$ 200,00 – R$ 875,00</span>
-                </div>
-                <p class="product-card__desc">
-                  Baseado no conceito Slow Food: encorpado, amarelo-acobreado e não filtrado. Ideal para harmonizar com massas e carnes.
-                </p>
-                <div class="product-card__actions">
-                  <a href="chopp-slow-beer/" class="btn btn--germania">Ver Detalhes</a>
-                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20cotar%20Chopp%20Slow%20Beer%20Germ%C3%A2nia." target="_blank" rel="noopener noreferrer" class="btn btn--outline-dark">Cotar</a>
-                </div>
-              </div>
-            </article>
-          </div>
-
           <!-- 4. Chopp com Vinho -->
-          <div class="product-card-wrapper" data-category="barris especiais">
+          <div class="product-card-wrapper" data-category="barris">
             <article class="product-card">
               <div class="product-card__media">
                 <span class="product-card__badge product-card__badge--special">Sucesso em Festas</span>
                 <img src="../assets/images/produtos/Germania_Vinhedo_Barril.jpg" alt="Chopp com vinho" class="product-card__img" width="449" height="449" loading="lazy">
-                <span class="product-card__specs-pill">Chopp + Vinho Tinto</span>
+                <span class="product-card__specs-pill">Barris 10L, 15L, 20L, 30L e 50L</span>
               </div>
               <div class="product-card__body">
-                <span class="product-card__category">Chopp Especial</span>
+                <span class="product-card__category">Chopp Germânia</span>
                 <h3 class="product-card__title">Chopp com Vinho</h3>
                 <div class="product-card__price">
-                  <span class="product-card__price-label">A partir de</span>
+                  <span class="product-card__price-label">10L a 50L</span>
                   <span>R$ 250,00 – R$ 992,50</span>
                 </div>
                 <p class="product-card__desc">
-                  A união perfeita entre a leveza do Chopp Germânia e o toque aromático do vinho tinto selecionado. Suave e marcante.
+                  A união perfeita entre a leveza do Chopp Germânia e o toque aromático do vinho tinto selecionado (UN: R$ 19,85/L).
                 </p>
                 <div class="product-card__actions">
                   <a href="chopp-com-vinho/chopp-com-vinho/" class="btn btn--germania">Ver Detalhes</a>
@@ -314,244 +313,477 @@
             </article>
           </div>
 
-          <!-- 5. Chopp Black -->
-          <div class="product-card-wrapper" data-category="barris especiais">
-            <article class="product-card">
-              <div class="product-card__media">
-                <span class="product-card__badge product-card__badge--special">Alta Cremosidade</span>
-                <img src="../assets/images/produtos/Germania_Black_Barril.jpg" alt="Chopp Black" class="product-card__img" width="449" height="449" loading="lazy">
-                <span class="product-card__specs-pill">Barril de 15 Litros</span>
-              </div>
-              <div class="product-card__body">
-                <span class="product-card__category">Chopp Especial</span>
-                <h3 class="product-card__title">Chopp Black</h3>
-                <p class="product-card__desc">
-                  Sabor especial, alta cremosidade, leveza e um processo diferenciado de fabricação em 4 fases de degustação.
-                </p>
-                <div class="product-card__actions">
-                  <a href="chopp-black/" class="btn btn--germania">Ver Detalhes</a>
-                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20cotar%20Chopp%20Black%20Germ%C3%A2nia." target="_blank" rel="noopener noreferrer" class="btn btn--outline-dark">Cotar</a>
-                </div>
-              </div>
-            </article>
-          </div>
-
-          <!-- 6. Germânia Growler -->
-          <div class="product-card-wrapper" data-category="growlers">
-            <article class="product-card">
-              <div class="product-card__media">
-                <span class="product-card__badge">Chopp Garrafa PET</span>
-                <img src="../assets/images/produtos/Growler-1000x1000h.jpg" alt="Germânia Growler" class="product-card__img" width="449" height="449" loading="lazy">
-                <span class="product-card__specs-pill">Prático para Viagem</span>
-              </div>
-              <div class="product-card__body">
-                <span class="product-card__category">Growler</span>
-                <h3 class="product-card__title">Germânia Growler</h3>
-                <div class="product-card__price">
-                  <span class="product-card__price-label">Unidade (1L)</span>
-                  <span>R$ 20,00 – R$ 28,00</span>
-                </div>
-                <p class="product-card__desc">
-                  Preserva o sabor e a tradição do chopp fresco sem conservantes e sem pasteurização, pronto para levar em garrafa PET.
-                </p>
-                <div class="product-card__actions">
-                  <a href="chopp-garrafa-pet-growler/" class="btn btn--germania">Ver Detalhes</a>
-                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20cotar%20Germ%C3%A2nia%20Growler." target="_blank" rel="noopener noreferrer" class="btn btn--outline-dark">Cotar</a>
-                </div>
-              </div>
-            </article>
-          </div>
-
-          <!-- 7. Cerveja sem Glúten (Lake Side Beer) -->
-          <div class="product-card-wrapper" data-category="cervejas especiais">
-            <article class="product-card">
-              <div class="product-card__media">
-                <span class="product-card__badge product-card__badge--special">Glúten Free • 6 ppm</span>
-                <img src="../assets/images/produtos/garrafa-gluten-free.png" alt="Cerveja sem Glúten Germânia Lake Side Beer" class="product-card__img" width="400" height="400" loading="lazy">
-                <span class="product-card__specs-pill">1ª Sem Glúten do Brasil</span>
-              </div>
-              <div class="product-card__body">
-                <span class="product-card__category">Cerveja Sem Glúten</span>
-                <h3 class="product-card__title">Cerveja sem Glúten (Lake Side Beer)</h3>
-                <p class="product-card__desc">
-                  A primeira cerveja sem glúten do Brasil! Lager clara com processo exclusivo de degradação do glúten (apenas 6 ppm).
-                </p>
-                <div class="product-card__actions">
-                  <a href="cerveja-gluten-free/" class="btn btn--germania">Ver Detalhes</a>
-                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20cotar%20Cerveja%20sem%20Gl%C3%BAten%20Lake%20Side%20Beer." target="_blank" rel="noopener noreferrer" class="btn btn--outline-dark">Cotar</a>
-                </div>
-              </div>
-            </article>
-          </div>
-
-          <!-- 8. Malzbier Glúten Free -->
-          <div class="product-card-wrapper" data-category="cervejas especiais">
-            <article class="product-card">
-              <div class="product-card__media">
-                <span class="product-card__badge product-card__badge--special">Glúten Free</span>
-                <img src="../assets/images/produtos/malzbier-gluten-free.png" alt="Malzbier Glúten Free" class="product-card__img" width="400" height="400" loading="lazy">
-                <span class="product-card__specs-pill">Cerveja Escura Sem Glúten</span>
-              </div>
-              <div class="product-card__body">
-                <span class="product-card__category">Cerveja Sem Glúten</span>
-                <h3 class="product-card__title">Malzbier Glúten Free</h3>
-                <p class="product-card__desc">
-                  Toda a cremosidade e o sabor adocicado equilibrado da Malzbier Germânia em versão segura para celíacos.
-                </p>
-                <div class="product-card__actions">
-                  <a href="cerveja-gluten-free/" class="btn btn--germania">Ver Detalhes</a>
-                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20cotar%20Malzbier%20Gl%C3%BAten%20Free." target="_blank" rel="noopener noreferrer" class="btn btn--outline-dark">Cotar</a>
-                </div>
-              </div>
-            </article>
-          </div>
-
-          <!-- 9. Cerveja Weissbier -->
-          <div class="product-card-wrapper" data-category="cervejas especiais">
-            <article class="product-card">
-              <div class="product-card__media">
-                <span class="product-card__badge">Cerveja de Trigo</span>
-                <img src="../assets/images/produtos/cerveja-weiss-500ml.png" alt="Cerveja Germânia Weissbier 500ml" class="product-card__img" width="400" height="400" loading="lazy">
-                <span class="product-card__specs-pill">Garrafa 500ml</span>
-              </div>
-              <div class="product-card__body">
-                <span class="product-card__category">Cerveja Especial</span>
-                <h3 class="product-card__title">Cerveja Weissbier</h3>
-                <p class="product-card__desc">
-                  Cerveja de trigo inspirada na escola alemã, com notas frutadas de banana e cravo e espuma densa e persistente.
-                </p>
-                <div class="product-card__actions" style="grid-template-columns: 1fr;">
-                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20cotar%20Cerveja%20Germ%C3%A2nia%20Weissbier." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Cotar no WhatsApp</a>
-                </div>
-              </div>
-            </article>
-          </div>
-
-          <!-- 10. Cerveja / Chopp Germânia IPA -->
-          <div class="product-card-wrapper" data-category="cervejas especiais">
+          <!-- 5. Chopp Germania IPA -->
+          <div class="product-card-wrapper" data-category="barris">
             <article class="product-card">
               <div class="product-card__media">
                 <span class="product-card__badge product-card__badge--special">India Pale Ale</span>
-                <img src="../assets/images/produtos/garrafa-ipa.png" alt="Cerveja Germânia IPA" class="product-card__img" width="400" height="400" loading="lazy">
-                <span class="product-card__specs-pill">Lúpulo Aromático</span>
+                <img src="../assets/images/produtos/Germania_IPA_Barril.jpg" alt="Chopp Germania IPA" class="product-card__img" width="449" height="449" loading="lazy">
+                <span class="product-card__specs-pill">Barris 10L, 15L e 30L</span>
               </div>
               <div class="product-card__body">
-                <span class="product-card__category">Cerveja Especial</span>
-                <h3 class="product-card__title">Chopp Germânia IPA (India Pale Ale)</h3>
+                <span class="product-card__category">Chopp Germânia</span>
+                <h3 class="product-card__title">Chopp Germania IPA</h3>
                 <div class="product-card__price">
-                  <span class="product-card__price-label">Barril 10L a 30L</span>
+                  <span class="product-card__price-label">10L a 30L</span>
                   <span>R$ 250,00 – R$ 597,00</span>
                 </div>
                 <p class="product-card__desc">
-                  Para os apreciadores de amargor equilibrado e aroma cítrico marcante de lúpulos selecionados.
+                  Amargor nobre e aroma cítrico marcante de lúpulos selecionados. Disponível em 10L (R$ 250), 15L (R$ 345) e 30L (R$ 597).
                 </p>
-                <div class="product-card__actions" style="grid-template-columns: 1fr;">
-                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20cotar%20Germ%C3%A2nia%20IPA." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Cotar no WhatsApp</a>
+                <div class="product-card__actions">
+                  <a href="chopp-germania-ipa-indian-pale-ale/" class="btn btn--germania">Ver Detalhes</a>
+                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20cotar%20Chopp%20Germania%20IPA." target="_blank" rel="noopener noreferrer" class="btn btn--outline-dark">Cotar</a>
                 </div>
               </div>
             </article>
           </div>
 
-          <!-- 11. Cerveja Clara -->
+          <!-- 6. Chopp Germania Black (Apenas por Encomenda, sem preço) -->
+          <div class="product-card-wrapper" data-category="barris">
+            <article class="product-card">
+              <div class="product-card__media">
+                <span class="product-card__badge product-card__badge--special">Apenas por Encomenda</span>
+                <img src="../assets/images/produtos/Germania_Black_Barril.jpg" alt="Chopp Germania Black" class="product-card__img" width="449" height="449" loading="lazy">
+                <span class="product-card__specs-pill">Consulte Disponibilidade</span>
+              </div>
+              <div class="product-card__body">
+                <span class="product-card__category">Chopp Germânia</span>
+                <h3 class="product-card__title">Chopp Germania Black</h3>
+                <div class="product-card__price">
+                  <span class="product-card__price-label">Disponibilidade:</span>
+                  <span>Apenas por encomenda</span>
+                </div>
+                <p class="product-card__desc">
+                  Sabor especial, alta cremosidade, leveza e processo diferenciado de fabricação em 4 fases. Fornecido apenas sob encomenda.
+                </p>
+                <div class="product-card__actions">
+                  <a href="chopp-black/" class="btn btn--germania">Ver Detalhes</a>
+                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20encomendar%20Chopp%20Black%20Germ%C3%A2nia." target="_blank" rel="noopener noreferrer" class="btn btn--outline-dark">Encomendar</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- 7. Growler Claro ou Escuro (1 litro) -->
+          <div class="product-card-wrapper" data-category="growlers">
+            <article class="product-card">
+              <div class="product-card__media">
+                <span class="product-card__badge">Chopp Garrafa PET 1L</span>
+                <img src="../assets/images/produtos/Growler-1000x1000h.jpg" alt="Growler Claro ou Escuro 1 litro" class="product-card__img" width="449" height="449" loading="lazy">
+                <span class="product-card__specs-pill">Claro R$ 20 • Escuro R$ 22</span>
+              </div>
+              <div class="product-card__body">
+                <span class="product-card__category">Growlers (1 Litro)</span>
+                <h3 class="product-card__title">Growler Claro ou Escuro (1 litro)</h3>
+                <div class="product-card__price">
+                  <span class="product-card__price-label">Un. / Pack 6x</span>
+                  <span>R$ 20,00 – R$ 132,00</span>
+                </div>
+                <p class="product-card__desc">
+                  Chopp Claro (R$ 20 un. / R$ 120 c/ 6un.) ou Chopp Escuro (R$ 22 un. / R$ 132 c/ 6un.) fresco em garrafa PET de 1L.
+                </p>
+                <div class="product-card__actions">
+                  <a href="chopp-garrafa-pet-growler/" class="btn btn--germania">Ver Detalhes</a>
+                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20cotar%20Growler%20Claro%20ou%20Escuro." target="_blank" rel="noopener noreferrer" class="btn btn--outline-dark">Cotar</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- 8. Growler Vinho ou IPA (1 litro) -->
+          <div class="product-card-wrapper" data-category="growlers">
+            <article class="product-card">
+              <div class="product-card__media">
+                <span class="product-card__badge product-card__badge--special">Chopp Garrafa PET 1L</span>
+                <img src="../assets/images/produtos/Growler-1000x1000h.jpg" alt="Growler Vinho ou IPA 1 litro" class="product-card__img" width="449" height="449" loading="lazy">
+                <span class="product-card__specs-pill">Vinho R$ 26 • IPA R$ 28</span>
+              </div>
+              <div class="product-card__body">
+                <span class="product-card__category">Growlers (1 Litro)</span>
+                <h3 class="product-card__title">Growler Vinho / IPA (1 litro)</h3>
+                <div class="product-card__price">
+                  <span class="product-card__price-label">Un. / Pack 6x</span>
+                  <span>R$ 26,00 – R$ 168,00</span>
+                </div>
+                <p class="product-card__desc">
+                  Chopp com Vinho (R$ 26 un. / R$ 156 c/ 6un.) ou Chopp IPA (R$ 28 un. / R$ 168 c/ 6un.) fresco em garrafa PET de 1L.
+                </p>
+                <div class="product-card__actions">
+                  <a href="chopp-garrafa-pet-growler/" class="btn btn--germania">Ver Detalhes</a>
+                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20cotar%20Growler%20Vinho%20ou%20IPA." target="_blank" rel="noopener noreferrer" class="btn btn--outline-dark">Cotar</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- CERVEJAS (FORA DA PLANILHA -> SEM PREÇO, SOB CONSULTA) -->
+
           <div class="product-card-wrapper" data-category="cervejas">
             <article class="product-card">
               <div class="product-card__media">
-                <span class="product-card__badge">Garrafa 600ml</span>
-                <img src="../assets/images/produtos/cerveja-clara.png" alt="Cerveja Clara Germânia" class="product-card__img" width="400" height="400" loading="lazy">
+                <span class="product-card__badge">Lata 710ml</span>
+                <img src="../assets/images/produtos/pilsen_lata_710.png" alt="Germania Clara 710ml" class="product-card__img" width="400" height="400" loading="lazy">
                 <span class="product-card__specs-pill">Pilsen Clássica</span>
               </div>
               <div class="product-card__body">
-                <span class="product-card__category">Cerveja em Garrafa</span>
-                <h3 class="product-card__title">Cerveja Clara</h3>
-                <p class="product-card__desc">
-                  Cerveja Pilsen clara e refrescante, produzida com água, malte e lúpulo selecionados no padrão Germânia.
-                </p>
+                <span class="product-card__category">Cervejas</span>
+                <h3 class="product-card__title">Germania Clara (710ml)</h3>
+                <p class="product-card__desc">Lata especial de 710ml da tradicional cerveja clara Germânia. Consulte disponibilidade e valores no WhatsApp.</p>
                 <div class="product-card__actions" style="grid-template-columns: 1fr;">
-                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20cotar%20Cerveja%20Clara%20Germ%C3%A2nia." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Cotar no WhatsApp</a>
+                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20consultar%20Germania%20Clara%20710ml." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Consultar no WhatsApp</a>
                 </div>
               </div>
             </article>
           </div>
 
-          <!-- 12. Cerveja Escura -->
+          <div class="product-card-wrapper" data-category="cervejas">
+            <article class="product-card">
+              <div class="product-card__media">
+                <span class="product-card__badge">Garrafa 500ml</span>
+                <img src="../assets/images/produtos/Cerveja-Germania-Weissbier-500ml.jpg" alt="Chopp Germania Weiss 500ml" class="product-card__img" width="400" height="400" loading="lazy">
+                <span class="product-card__specs-pill">Cerveja de Trigo</span>
+              </div>
+              <div class="product-card__body">
+                <span class="product-card__category">Cervejas</span>
+                <h3 class="product-card__title">Chopp Germania Weiss (500ml)</h3>
+                <p class="product-card__desc">Cerveja de trigo inspirada na escola alemã, em garrafa de 500ml.</p>
+                <div class="product-card__actions">
+                  <a href="cerveja-weissbier/" class="btn btn--germania">Ver Detalhes</a>
+                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20consultar%20Germania%20Weiss%20500ml." target="_blank" rel="noopener noreferrer" class="btn btn--outline-dark">Consultar</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="product-card-wrapper" data-category="cervejas">
+            <article class="product-card">
+              <div class="product-card__media">
+                <span class="product-card__badge product-card__badge--special">Garrafa 500ml</span>
+                <img src="../assets/images/produtos/Cerveja-Germania-IPA-500ml.jpg" alt="Chopp Germania IPA 500ml" class="product-card__img" width="400" height="400" loading="lazy">
+                <span class="product-card__specs-pill">India Pale Ale</span>
+              </div>
+              <div class="product-card__body">
+                <span class="product-card__category">Cervejas</span>
+                <h3 class="product-card__title">Chopp Germania IPA (500ml)</h3>
+                <p class="product-card__desc">India Pale Ale Germânia em garrafa de 500ml com amargor equilibrado e lúpulos aromáticos.</p>
+                <div class="product-card__actions" style="grid-template-columns: 1fr;">
+                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20consultar%20Germania%20IPA%20500ml." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Consultar no WhatsApp</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
           <div class="product-card-wrapper" data-category="cervejas">
             <article class="product-card">
               <div class="product-card__media">
                 <span class="product-card__badge">Garrafa 600ml</span>
-                <img src="../assets/images/produtos/cerveja-escura.png" alt="Cerveja Escura Germânia" class="product-card__img" width="400" height="400" loading="lazy">
-                <span class="product-card__specs-pill">Malzbier</span>
+                <img src="../assets/images/produtos/Cerveja-Germania-Puro-Malte-600ml.jpg" alt="Cerveja Puro Malte 600ml" class="product-card__img" width="400" height="400" loading="lazy">
+                <span class="product-card__specs-pill">Puro Malte</span>
               </div>
               <div class="product-card__body">
-                <span class="product-card__category">Cerveja em Garrafa</span>
-                <h3 class="product-card__title">Cerveja Escura</h3>
-                <p class="product-card__desc">
-                  Cerveja escura encorpada com notas de malte tostado e dulçor equilibrado, ideal para eventos e gastronomia.
-                </p>
+                <span class="product-card__category">Cervejas</span>
+                <h3 class="product-card__title">Cerveja Puro Malte (600ml)</h3>
+                <p class="product-card__desc">Cerveja Germânia Puro Malte em garrafa de 600ml para festas e confraternizações.</p>
                 <div class="product-card__actions" style="grid-template-columns: 1fr;">
-                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20cotar%20Cerveja%20Escura%20Germ%C3%A2nia." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Cotar no WhatsApp</a>
+                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20consultar%20Cerveja%20Puro%20Malte%20600ml." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Consultar no WhatsApp</a>
                 </div>
               </div>
             </article>
           </div>
 
-          <!-- 13. Cerveja Chopp Vinho -->
-          <div class="product-card-wrapper" data-category="cervejas especiais">
-            <article class="product-card">
-              <div class="product-card__media">
-                <span class="product-card__badge product-card__badge--special">Chopp &amp; Vinho</span>
-                <img src="../assets/images/produtos/cerveja-chopp-vinho.png" alt="Cerveja Chopp Vinho" class="product-card__img" width="400" height="400" loading="lazy">
-                <span class="product-card__specs-pill">Garrafa</span>
-              </div>
-              <div class="product-card__body">
-                <span class="product-card__category">Cerveja Especial</span>
-                <h3 class="product-card__title">Cerveja Chopp Vinho</h3>
-                <p class="product-card__desc">
-                  A combinação clássica do Chopp Germânia com vinho tinto na versão em garrafa pronta para servir gelada.
-                </p>
-                <div class="product-card__actions" style="grid-template-columns: 1fr;">
-                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20cotar%20Cerveja%20Chopp%20Vinho%20Germ%C3%A2nia." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Cotar no WhatsApp</a>
-                </div>
-              </div>
-            </article>
-          </div>
-
-          <!-- 14. Long Neck Clara -->
           <div class="product-card-wrapper" data-category="cervejas">
             <article class="product-card">
               <div class="product-card__media">
-                <span class="product-card__badge">Long Neck 355ml</span>
-                <img src="../assets/images/produtos/long-neck-clara.png" alt="Long Neck Clara Germânia" class="product-card__img" width="400" height="400" loading="lazy">
-                <span class="product-card__specs-pill">Pronta para Servir</span>
+                <span class="product-card__badge product-card__badge--special">Garrafa 600ml</span>
+                <img src="../assets/images/produtos/Cerveja-Germania-Black-600ml.jpg" alt="Cerveja Black 600ml" class="product-card__img" width="400" height="400" loading="lazy">
+                <span class="product-card__specs-pill">Escura Especial</span>
               </div>
               <div class="product-card__body">
-                <span class="product-card__category">Long Neck</span>
-                <h3 class="product-card__title">Long Neck Clara</h3>
-                <p class="product-card__desc">
-                  Praticidade para festas, baladas e eventos corporativos com o sabor leve da cerveja clara Germânia.
-                </p>
+                <span class="product-card__category">Cervejas</span>
+                <h3 class="product-card__title">Cerveja Black (600ml)</h3>
+                <p class="product-card__desc">Cerveja Germânia Black cremosa e encorpada em garrafa de 600ml.</p>
                 <div class="product-card__actions" style="grid-template-columns: 1fr;">
-                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20cotar%20Long%20Neck%20Clara%20Germ%C3%A2nia." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Cotar no WhatsApp</a>
+                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20consultar%20Cerveja%20Black%20600ml." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Consultar no WhatsApp</a>
                 </div>
               </div>
             </article>
           </div>
 
-          <!-- 15. Long Neck Escura -->
           <div class="product-card-wrapper" data-category="cervejas">
             <article class="product-card">
               <div class="product-card__media">
-                <span class="product-card__badge">Long Neck 355ml</span>
-                <img src="../assets/images/produtos/long-neck-escura.png" alt="Long Neck Escura Germânia" class="product-card__img" width="400" height="400" loading="lazy">
+                <span class="product-card__badge">Garrafa 600ml</span>
+                <img src="../assets/images/produtos/Cerveja-Germania-Escura-600ml.jpg" alt="Cerveja Escura 600ml" class="product-card__img" width="400" height="400" loading="lazy">
                 <span class="product-card__specs-pill">Malzbier</span>
               </div>
               <div class="product-card__body">
-                <span class="product-card__category">Long Neck</span>
-                <h3 class="product-card__title">Long Neck Escura</h3>
-                <p class="product-card__desc">
-                  Cerveja escura tipo Malzbier em garrafa Long Neck de 355ml, perfeita para atender todos os convidados da sua festa.
-                </p>
+                <span class="product-card__category">Cervejas</span>
+                <h3 class="product-card__title">Cerveja Escura (600ml)</h3>
+                <p class="product-card__desc">Cerveja escura Germânia em garrafa de 600ml com notas equilibradas de malte torrado.</p>
+                <div class="product-card__actions">
+                  <a href="cerveja-escura/" class="btn btn--germania">Ver Detalhes</a>
+                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20consultar%20Cerveja%20Escura%20600ml." target="_blank" rel="noopener noreferrer" class="btn btn--outline-dark">Consultar</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="product-card-wrapper" data-category="cervejas">
+            <article class="product-card">
+              <div class="product-card__media">
+                <span class="product-card__badge">Garrafa 600ml</span>
+                <img src="../assets/images/produtos/Cerveja-Pilsen-Germania-600ml.jpg" alt="Cerveja Clara 600ml" class="product-card__img" width="400" height="400" loading="lazy">
+                <span class="product-card__specs-pill">Pilsen</span>
+              </div>
+              <div class="product-card__body">
+                <span class="product-card__category">Cervejas</span>
+                <h3 class="product-card__title">Cerveja Clara (600ml)</h3>
+                <p class="product-card__desc">Cerveja Pilsen Germânia leve e refrescante em garrafa de 600ml.</p>
+                <div class="product-card__actions">
+                  <a href="cerveja-clara/" class="btn btn--germania">Ver Detalhes</a>
+                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20consultar%20Cerveja%20Clara%20600ml." target="_blank" rel="noopener noreferrer" class="btn btn--outline-dark">Consultar</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="product-card-wrapper" data-category="cervejas">
+            <article class="product-card">
+              <div class="product-card__media">
+                <span class="product-card__badge product-card__badge--special">Glúten Free • 355ml</span>
+                <img src="../assets/images/produtos/Long-Neck_Gluten-Free_355.jpg" alt="Cerveja Long Neck sem Gluten 355ml" class="product-card__img" width="400" height="400" loading="lazy">
+                <span class="product-card__specs-pill">1ª Sem Glúten do Brasil</span>
+              </div>
+              <div class="product-card__body">
+                <span class="product-card__category">Cervejas</span>
+                <h3 class="product-card__title">Cerveja Long Neck sem Glúten (355ml)</h3>
+                <p class="product-card__desc">Germânia Lake Side Beer: cerveja sem glúten (apenas 6 ppm) segura para celíacos.</p>
+                <div class="product-card__actions">
+                  <a href="cerveja-gluten-free/" class="btn btn--germania">Ver Detalhes</a>
+                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20consultar%20Cerveja%20sem%20Gluten%20355ml." target="_blank" rel="noopener noreferrer" class="btn btn--outline-dark">Consultar</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- DIVERSOS & LOCAÇÃO (VALORES DA PLANILHA + ITENS FORA DA PLANILHA SEM VALOR) -->
+
+          <div class="product-card-wrapper" data-category="diversos">
+            <article class="product-card">
+              <div class="product-card__media">
+                <span class="product-card__badge">Locação • Planilha 2026</span>
+                <img src="../assets/images/servicos/chopeira-gelo-1-bico.png" alt="Chopeira Gelo locação" class="product-card__img" width="200" height="167" loading="lazy">
+                <span class="product-card__specs-pill">c/ 2 pc. gelo + 1 cil. CO₂</span>
+              </div>
+              <div class="product-card__body">
+                <span class="product-card__category">Diversos &amp; Locação</span>
+                <h3 class="product-card__title">Chopeira Gelo (locação)</h3>
+                <div class="product-card__price">
+                  <span class="product-card__price-label">Locação</span>
+                  <span>R$ 50,00</span>
+                </div>
+                <p class="product-card__desc">Acompanha 2 pacotes de gelo e 1 cilindro de gás CO₂. Ideal para locais sem energia elétrica.</p>
                 <div class="product-card__actions" style="grid-template-columns: 1fr;">
-                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20cotar%20Long%20Neck%20Escura%20Germ%C3%A2nia." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Cotar no WhatsApp</a>
+                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20alugar%20Chopeira%20a%20Gelo." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Solicitar no WhatsApp</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="product-card-wrapper" data-category="diversos">
+            <article class="product-card">
+              <div class="product-card__media">
+                <span class="product-card__badge product-card__badge--special">Locação • Planilha 2026</span>
+                <img src="../assets/images/servicos/chopeira-eletrica-1-bico.png" alt="Chopeira Elétrica locação" class="product-card__img" width="250" height="241" loading="lazy">
+                <span class="product-card__specs-pill">c/ 1 cil. gás CO₂</span>
+              </div>
+              <div class="product-card__body">
+                <span class="product-card__category">Diversos &amp; Locação</span>
+                <h3 class="product-card__title">Chopeira Elétrica (locação)</h3>
+                <div class="product-card__price">
+                  <span class="product-card__price-label">Locação</span>
+                  <span>R$ 90,00</span>
+                </div>
+                <p class="product-card__desc">Acompanha 1 cilindro de gás CO₂. Gela o chopp na passagem sem necessidade de gelo.</p>
+                <div class="product-card__actions" style="grid-template-columns: 1fr;">
+                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20alugar%20Chopeira%20El%C3%A9trica." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Solicitar no WhatsApp</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="product-card-wrapper" data-category="diversos">
+            <article class="product-card">
+              <div class="product-card__media">
+                <span class="product-card__badge">Planilha 2026</span>
+                <img src="../assets/images/diversos/copo-plastico.jpg" alt="Copo plástico 300ml 50 unidades" class="product-card__img" width="400" height="400" loading="lazy">
+                <span class="product-card__specs-pill">Pacote 50 un.</span>
+              </div>
+              <div class="product-card__body">
+                <span class="product-card__category">Diversos &amp; Locação</span>
+                <h3 class="product-card__title">Copo plástico (300ml / 50 unidades)</h3>
+                <div class="product-card__price">
+                  <span class="product-card__price-label">Unidade</span>
+                  <span>R$ 25,00</span>
+                </div>
+                <p class="product-card__desc">Copos descartáveis de 300ml no tamanho padrão para servir chopp em festas e eventos.</p>
+                <div class="product-card__actions" style="grid-template-columns: 1fr;">
+                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20incluir%20Copo%20Pl%C3%A1stico%20300ml%2050un." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Pedir no WhatsApp</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="product-card-wrapper" data-category="diversos">
+            <article class="product-card">
+              <div class="product-card__media">
+                <span class="product-card__badge">Planilha 2026</span>
+                <img src="../assets/images/diversos/gelo.jpg" alt="Gelo 5kg" class="product-card__img" width="400" height="400" loading="lazy">
+                <span class="product-card__specs-pill">Pacote 5kg</span>
+              </div>
+              <div class="product-card__body">
+                <span class="product-card__category">Diversos &amp; Locação</span>
+                <h3 class="product-card__title">Gelo (5kg)</h3>
+                <div class="product-card__price">
+                  <span class="product-card__price-label">Pacote</span>
+                  <span>R$ 25,00</span>
+                </div>
+                <p class="product-card__desc">Pacote de gelo de 5kg para chopeiras a gelo ou refrigeração de bebidas no evento.</p>
+                <div class="product-card__actions" style="grid-template-columns: 1fr;">
+                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20incluir%20Gelo%205kg." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Pedir no WhatsApp</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Itens fora da planilha (sem preço, sob consulta) -->
+          <div class="product-card-wrapper" data-category="diversos">
+            <article class="product-card">
+              <div class="product-card__media">
+                <img src="../assets/images/diversos/copo-plastico.jpg" alt="Copo plástico 300ml 100 unidades" class="product-card__img" width="400" height="400" loading="lazy">
+                <span class="product-card__specs-pill">Pacote 100 un.</span>
+              </div>
+              <div class="product-card__body">
+                <span class="product-card__category">Diversos &amp; Locação</span>
+                <h3 class="product-card__title">Copo plástico (300ml / 100 unidades)</h3>
+                <p class="product-card__desc">Pacote econômico com 100 copos plásticos descartáveis de 300ml. Consulte disponibilidade no WhatsApp.</p>
+                <div class="product-card__actions" style="grid-template-columns: 1fr;">
+                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20consultar%20Copo%20Pl%C3%A1stico%20300ml%20100un." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Consultar no WhatsApp</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="product-card-wrapper" data-category="diversos">
+            <article class="product-card">
+              <div class="product-card__media">
+                <img src="../assets/images/diversos/copo-plastico.jpg" alt="Copo plástico 500ml 50 unidades" class="product-card__img" width="400" height="400" loading="lazy">
+                <span class="product-card__specs-pill">Pacote 50 un.</span>
+              </div>
+              <div class="product-card__body">
+                <span class="product-card__category">Diversos &amp; Locação</span>
+                <h3 class="product-card__title">Copo plástico (500ml / 50 unidades)</h3>
+                <p class="product-card__desc">Pacote com 50 copos descartáveis de 500ml para chopp. Consulte disponibilidade no WhatsApp.</p>
+                <div class="product-card__actions" style="grid-template-columns: 1fr;">
+                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20consultar%20Copo%20Pl%C3%A1stico%20500ml%2050un." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Consultar no WhatsApp</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="product-card-wrapper" data-category="diversos">
+            <article class="product-card">
+              <div class="product-card__media">
+                <img src="../assets/images/diversos/copo-tulipa-black.png" alt="Copo tulipa black" class="product-card__img" width="400" height="400" loading="lazy">
+              </div>
+              <div class="product-card__body">
+                <span class="product-card__category">Copos &amp; Canecas de Vidro</span>
+                <h3 class="product-card__title">Copo Tulipa Black</h3>
+                <p class="product-card__desc">Copo tulipa exclusivo Germânia Black. Consulte disponibilidade e valores no WhatsApp.</p>
+                <div class="product-card__actions" style="grid-template-columns: 1fr;">
+                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20consultar%20Copo%20Tulipa%20Black." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Consultar no WhatsApp</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="product-card-wrapper" data-category="diversos">
+            <article class="product-card">
+              <div class="product-card__media">
+                <img src="../assets/images/diversos/caneca-slow-beer.png" alt="Caneca slow beer" class="product-card__img" width="400" height="400" loading="lazy">
+              </div>
+              <div class="product-card__body">
+                <span class="product-card__category">Copos &amp; Canecas de Vidro</span>
+                <h3 class="product-card__title">Caneca Slow Beer</h3>
+                <p class="product-card__desc">Caneca de vidro personalizada Germânia Slow Beer. Consulte disponibilidade no WhatsApp.</p>
+                <div class="product-card__actions" style="grid-template-columns: 1fr;">
+                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20consultar%20Caneca%20Slow%20Beer." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Consultar no WhatsApp</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="product-card-wrapper" data-category="diversos">
+            <article class="product-card">
+              <div class="product-card__media">
+                <img src="../assets/images/diversos/caneca-manhattan.png" alt="Caneca manhattan" class="product-card__img" width="400" height="400" loading="lazy">
+              </div>
+              <div class="product-card__body">
+                <span class="product-card__category">Copos &amp; Canecas de Vidro</span>
+                <h3 class="product-card__title">Caneca Manhattan</h3>
+                <p class="product-card__desc">Caneca de vidro modelo Manhattan Germânia. Consulte disponibilidade no WhatsApp.</p>
+                <div class="product-card__actions" style="grid-template-columns: 1fr;">
+                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20consultar%20Caneca%20Manhattan." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Consultar no WhatsApp</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="product-card-wrapper" data-category="diversos">
+            <article class="product-card">
+              <div class="product-card__media">
+                <img src="../assets/images/diversos/copo-tulipa.png" alt="Copo tulipa" class="product-card__img" width="400" height="400" loading="lazy">
+              </div>
+              <div class="product-card__body">
+                <span class="product-card__category">Copos &amp; Canecas de Vidro</span>
+                <h3 class="product-card__title">Copo Tulipa</h3>
+                <p class="product-card__desc">Copo tulipa de vidro tradicional Germânia. Consulte disponibilidade no WhatsApp.</p>
+                <div class="product-card__actions" style="grid-template-columns: 1fr;">
+                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20consultar%20Copo%20Tulipa." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Consultar no WhatsApp</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="product-card-wrapper" data-category="diversos">
+            <article class="product-card">
+              <div class="product-card__media">
+                <img src="../assets/images/diversos/copo-caldereta.png" alt="Copo caldereta" class="product-card__img" width="400" height="400" loading="lazy">
+              </div>
+              <div class="product-card__body">
+                <span class="product-card__category">Copos &amp; Canecas de Vidro</span>
+                <h3 class="product-card__title">Copo Caldereta</h3>
+                <p class="product-card__desc">Copo caldereta de vidro personalizado Germânia. Consulte disponibilidade no WhatsApp.</p>
+                <div class="product-card__actions" style="grid-template-columns: 1fr;">
+                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20consultar%20Copo%20Caldereta." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Consultar no WhatsApp</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="product-card-wrapper" data-category="diversos">
+            <article class="product-card">
+              <div class="product-card__media">
+                <img src="../assets/images/diversos/copo-vidro-locacao.png" alt="Copo vidro germania locação caixa com 12" class="product-card__img" width="400" height="400" loading="lazy">
+                <span class="product-card__specs-pill">Caixa com 12 un.</span>
+              </div>
+              <div class="product-card__body">
+                <span class="product-card__category">Locação de Copos</span>
+                <h3 class="product-card__title">Copo vidro Germânia (locação) – caixa com 12</h3>
+                <p class="product-card__desc">Locação de copos de vidro Germânia em caixa com 12 unidades para festas e eventos.</p>
+                <div class="product-card__actions" style="grid-template-columns: 1fr;">
+                  <a href="https://wa.me/5511940386990?text=Ol%C3%A1!%20Quero%20consultar%20loca%C3%A7%C3%A3o%20de%20Copo%20Vidro%20Germ%C3%A2nia%20cx%2012." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Consultar no WhatsApp</a>
                 </div>
               </div>
             </article>
